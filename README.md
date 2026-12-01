@@ -69,4 +69,5 @@ $FFFC  RESET ......... Back to C64 demos, for the love of real optimization.
 
 ### 📡 Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Patrick%20Colis-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/patrick-colis-1a1885302/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Patrick%20Colis-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/patrick-colis-9670b42/)
+
