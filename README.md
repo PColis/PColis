@@ -35,10 +35,11 @@ Most of that work is proprietary, so it isn't on this page. Here's what I can sa
 ### ⚙️ Toolbox
 
 - **Languages:** C++26, C, assembly
+- **Libraries:** STL, Boost
 - **Performance:** SIMD, lock-free concurrency, cache-aware data layouts
-- **Platforms:** multi-platform by design using STL
+- **Platforms:** multi-platform by design, standard C++ first
 - **Toolchain:** CMake, Ninja, LLVM / clang, clangd, clang-tidy, vcpkg, doctest, GitHub / GitLab CI
-- **Craft:** KISS and Clean Code Programming. Fast code doesn't have to be unreadable.
+- **Craft:** KISS and Clean Code. Fast code doesn't have to be unreadable.
 - **Always on the lookout:** new language features and tools that cut complexity and cycles at the same time
 - **AI:** prompting is part of my toolkit, like a debugger or a profiler. Same rigor, much faster.
 
