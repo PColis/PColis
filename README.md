@@ -53,14 +53,15 @@ fix in [llvm/llvm-project#237634](https://github.com/llvm/llvm-project/pull/2376
 ### 🗺️ Memory map
 
 ```text
-$0000  TI-99/4A ...... BASIC, typed in from Hebdogiciel listings. The first GOTO.
-$1000  C64 / CPC ..... 6502 and Z80 assembly.
-$2000  Amiga ......... 68000 assembly, my home turf. Lead coder of Ackerlight,
+$0000  TI-99/4A ...... BASIC. Picked over the VIC-20. Then came Hebdogiciel. The first GOTO.
+$1000  C64 / CPC ..... 6502 and Z80 assembly. Among one of the first to crack Ocean's
+                       CPC protection, built on the Z80's R register.
+$2000  Amiga ......... 68000 assembly using SEKA, my home turf. Lead coder of Ackerlight,
                        arguably Europe's #1 Amiga group in 1989.
 $3000  Game dev ...... Wing of Glory, an Amiga remake of 1942. Reached RC, never released.
 $4000  PC ............ x86 assembly, then C, then C++. Rust is next.
 $5000  Zenon Media ... Lead developer. 30 years and counting.
-$FFFC  RESET ......... Back to C64 demos, for the love of real optimization.
+$FFFC  RESET ......... Back to C64 demos, for the love of real optimization and challenge.
 ```
 
 > *The scene taught me that one cycle matters.
