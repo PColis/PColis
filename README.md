@@ -53,7 +53,7 @@ fix in [llvm/llvm-project#237634](https://github.com/llvm/llvm-project/pull/2376
 ### 🗺️ Memory map
 
 ```text
-$0000  TI-99/4A ...... BASIC. The first GOTO.
+$0000  TI-99/4A ...... BASIC, typed in from Hebdogiciel listings. The first GOTO.
 $1000  C64 / CPC ..... 6502 and Z80 assembly.
 $2000  Amiga ......... 68000 assembly, my home turf. Lead coder of Ackerlight,
                        arguably Europe's #1 Amiga group in 1989.
