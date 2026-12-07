@@ -58,7 +58,7 @@ $1000  C64 / CPC ..... 6502 and Z80 assembly. Among one of the first to crack Oc
                        CPC protection, built on the Z80's R register.
 $2000  Amiga ......... 68000 assembly using SEKA, my home turf. Lead coder of Ackerlight,
                        arguably Europe's #1 Amiga group in 1989.
-$3000  Game dev ...... Wing of Glory, an Amiga remake of 1942. Reached RC, never released.
+$3000  Game dev ...... Wings of Glory, an Amiga remake of 1942. Reached RC, never released.
 $4000  PC ............ x86 assembly, then C, then C++. Rust is next.
 $5000  Zenon Media ... Lead developer. 30 years and counting.
 $FFFC  RESET ......... Back to C64 demos, for the love of real optimization and challenge.
